@@ -1,29 +1,33 @@
 # llemonAI PDF Annotator (formerly llemonAI Reader)
 
-A free PDF reader, annotator and presentation tool for **Windows**, **macOS** and **Android**, from [llemonai](https://llemonai.in). Made for advocates and lawyers, online tutors, lecturers, students and corporate trainers.
+A free PDF reader, annotator and presentation tool for **Windows**, **macOS** and **Android**, from [llemonai](https://llemonai.in). Made first for advocates who argue from paper books, and for tutors, lecturers, students and trainers.
 
 - **Website:** https://llemonai.in/reader.html
 - **Download:** https://llemonai.in/reader.html#download
 - **Latest release:** https://github.com/llemonai/llemon-reader/releases/latest
 
+![llemonAI PDF Annotator: a witness statement with the white paper beside it, holding a copied sentence, a circled paragraph and a note, each linked to its place in the PDF](https://llemonai.in/screenshots/reader-whiteboard.png)
+
+**Current version: 2.0.6** (4 December 2026). Free, every feature, with no subscription, no account and no ads. Files stay on your device and it works offline.
+
 ## What it does
 
-- **Presentation mode (Windows and macOS):** a separate audience window shows only the PDF page on a projector or video call, while you keep all the controls, thumbnails and notes.
-- **Paper book mode (for advocates):** set the printed page numbers once; Go to page then takes the number the court uses, on a large keypad. Every appended file keeps its own page numbers, and Delete file removes appended files again.
-- **Compare:** another page beside the one you are reading, such as two witnesses' statements or the evidence beside the judgment, to mark where they differ.
-- **Switch to llemonAI Bare Acts:** when [llemonAI Bare Acts](https://github.com/llemonai/llemon-bare-acts) is on the same device, one button opens the act you need, with your notes on it, and another brings you back.
-- **White paper:** numbered white pages beside the PDF with every whiteboard tool.
-- **Whiteboard:** typed and handwritten notes, text and areas taken from pages, linked to their places in the PDF and grouped. Tapping a note opens each linked place in turn.
-- **Scan with the camera:** a photo of a page is straightened, cleaned up and added as a new page.
-- **Side panel:** docked on the left and independent of the document, with the PDF's index, page thumbnails, notes, bookmarks and search.
-- **Type and paste onto pages:** type on any page, such as an inserted blank page, with font, size, bold, italic, underline and colour, and paste text or pictures (screenshots, pictures from other apps) with Ctrl+V. Each also gets a whiteboard box that leads back to its page.
-- **Annotations:** highlight, underline, circle, freehand pen, an eraser, sticky notes, notes on text or whole pages, and bookmarks for pages or comments.
-- **Search:** finds single words or whole sentences.
-- **Page management:** add blank pages, delete, drag to reorder, rotate, hide, or insert another PDF or Word file at any position.
-- **Merging:** append PDF and Word (.docx) files.
-- **Saving:** Save keeps annotations editable, Export master PDF burns them in and adds a notes appendix, and Print includes everything.
-- **Privacy:** documents never leave your device.
-- **Updates:** About → Check for updates downloads a newer release, checks its SHA-256 checksum and installs it. Nothing is checked unless you click it.
+- **White paper beside the PDF:** numbered pages for typed and handwritten notes, each linked to its place in the PDF. Copy a passage, drag over an area, or circle a paragraph with the pen and tap **Pull out**; the place stays marked on the PDF, and tapping either side jumps to the other.
+- **Built-in scanner:** photograph a document handed over in court with the tablet camera. The app finds the edges, straightens and cleans it, and adds it to the open PDF as a new page.
+- **Stylus and finger on Android:** once you use a stylus only it writes, your finger scrolls, links and erases, and a resting palm is ignored. A Finger button lets a finger write when the stylus is flat.
+- **Huge files:** tested with PDFs of more than 70,000 pages; files of any size open and save on Windows and macOS. Rotating, moving and deleting pages is instant.
+- **For advocates:** paper book numbering (Go to page by the printed number, on a large keypad), appended documents that keep their own page numbers, **Compare** for two witness statements side by side, and one tap to [llemonAI Bare Acts](https://llemonai.in/bare-acts.html).
+- **Presentation mode (Windows and macOS):** a projector or video call sees only the PDF page, live, while your notes stay on your screen.
+- **Mark up:** highlight and underline (on text and scanned pages), circle, pen, eraser, sticky notes, typed text, pasted pictures, bookmarks, and **Hide part** to blur or blank out a name or number.
+- **Pages and files:** open PDF and Word files, append several at once, add blank pages, move, rotate, hide or delete pages, open password-protected PDFs, and make big scans smaller.
+- **Saving:** everything is saved inside the PDF as standard annotations, with no project files. Export makes a final copy with a notes list; Print includes your marks.
+- **Updates:** About, then Check for updates, installs a newer release after checking its SHA-256 checksum.
+
+The full feature list, screenshots and FAQ are on the [website](https://llemonai.in/reader.html).
+
+| | |
+|---|---|
+| ![Scanner finding the edges of a photographed court order](https://llemonai.in/screenshots/reader-scan.png) | ![Two witness statements side by side in Compare](https://llemonai.in/screenshots/reader-compare.png) |
 
 ## Requirements
 
@@ -39,17 +43,17 @@ The builds are signed with llemonai's own self-signed certificate (Windows), rel
 
 To confirm a file is genuine, compare its SHA256 checksum. On Windows, run `certutil -hashfile <file> SHA256`; on a Mac, `shasum -a 256 <file>`.
 
-| File (v2.0.5) | SHA256 |
+| File (v2.0.6) | SHA256 |
 |---|---|
-| `llemonAI-Reader-2.0.5-android.apk` | `0D93166D4F09A81E479FB77AF6DCE816953CAC8EB526F24E3A6E394E58AB3D1F` |
-| `llemonAI-Reader-2.0.5-macos.dmg` | `62C9CF0C21F786C7B53940D8B508E2D81565503B1805F67B80EC2E158E37AB8E` |
-| `llemonAI-Reader-2.0.5-macos.zip` | `D6E45F321F23C17CF8B3C385294EE6E6F1553DECBAE1FB492B96A036DE36BEC3` |
-| `llemonAI-Reader-2.0.5-win-x64.exe` | `D6EAAD0CC94382009663A0E147CB344F5A3BA22977B1FA07FC8EA1414EBF04DB` |
-| `llemonAI-Reader-2.0.5-win-x86.exe` | `4D30646A20BB96EBA2A1D81A14DA251A7759D1F5DB9F7DE2A98210086FB4E210` |
+| `llemonAI-Reader-2.0.6-android.apk` | `3e421efca19f0fa20aac172e84a18530815ba597fd705184d6475858b26b93ba` |
+| `llemonAI-Reader-2.0.6-macos.dmg` | `43ec069eeaae819e1a68042d73e949c9bdf4e3a8034c22ba5dbce0b7d040de0f` |
+| `llemonAI-Reader-2.0.6-macos.zip` | `037f2935b91f4c11534632c5eb37ec87d40d1e4b40b809aa290d1c6289b22c3f` |
+| `llemonAI-Reader-2.0.6-win-x64.exe` | `a3755f7b2e86f6fab5dad2c851bab4fd7ecf0a8938bb5bd366847a74023a1d79` |
+| `llemonAI-Reader-2.0.6-win-x86.exe` | `971653a56fc4bd2051ff455c2cfb6a75d4729ec677e7a60b705aca80bf5d1027` |
 
 ## Repo contents
 
-This repository holds only the release binaries and this README. The application source code is not public.
+This repository holds the release downloads (under [Releases](https://github.com/llemonai/llemon-reader/releases)) and this README. llemonAI PDF Annotator is free to download and use, but it is not open source: the application source code is not public.
 
 Third-party open-source components are listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
