@@ -8,7 +8,7 @@ A free PDF reader, annotator and presentation tool for **Windows**, **macOS** an
 
 ![llemonAI PDF Annotator: a witness statement with the white paper beside it, holding a copied sentence, a circled paragraph and a note, each linked to its place in the PDF](https://llemonai.in/screenshots/reader-whiteboard.png)
 
-**Current version: 2.0.6** (4 December 2026). Free, every feature, with no subscription, no account and no ads. Files stay on your device and it works offline.
+**Current version: 2.0.7** (13 December 2026). Free, every feature, with no subscription, no account and no ads. Files stay on your device and it works offline.
 
 ## What it does
 
@@ -43,13 +43,13 @@ The builds are signed with llemonai's own self-signed certificate (Windows), rel
 
 To confirm a file is genuine, compare its SHA256 checksum. On Windows, run `certutil -hashfile <file> SHA256`; on a Mac, `shasum -a 256 <file>`.
 
-| File (v2.0.6) | SHA256 |
+| File (v2.0.7) | SHA256 |
 |---|---|
-| `llemonAI-Reader-2.0.6-android.apk` | `3e421efca19f0fa20aac172e84a18530815ba597fd705184d6475858b26b93ba` |
-| `llemonAI-Reader-2.0.6-macos.dmg` | `43ec069eeaae819e1a68042d73e949c9bdf4e3a8034c22ba5dbce0b7d040de0f` |
-| `llemonAI-Reader-2.0.6-macos.zip` | `037f2935b91f4c11534632c5eb37ec87d40d1e4b40b809aa290d1c6289b22c3f` |
-| `llemonAI-Reader-2.0.6-win-x64.exe` | `a3755f7b2e86f6fab5dad2c851bab4fd7ecf0a8938bb5bd366847a74023a1d79` |
-| `llemonAI-Reader-2.0.6-win-x86.exe` | `971653a56fc4bd2051ff455c2cfb6a75d4729ec677e7a60b705aca80bf5d1027` |
+| `llemonAI-Reader-2.0.7-android.apk` | `4197e2d3e0b6a02cbbb8afe7da944f45c1deb3c971519839156df39a26512b24` |
+| `llemonAI-Reader-2.0.7-macos.dmg` | `416253085c2a507776cea843a102a61f0e6b1c5e3c64eeb0e2513e0f6cb438df` |
+| `llemonAI-Reader-2.0.7-macos.zip` | `f25ffae1bd411703c20f6eb592979a576619c095916cc4c61de0089fb7dd5b93` |
+| `llemonAI-Reader-2.0.7-win-x64.exe` | `e9f35e8c9c586695700bc063c22c11145e9a693d9e8df9e783ff9cb38579b509` |
+| `llemonAI-Reader-2.0.7-win-x86.exe` | `106d77c654fc6c606b69c2f3c13fc1ea20c6d0fe9f8cc09f3aba7c2c0049f0e1` |
 
 ## Repo contents
 
